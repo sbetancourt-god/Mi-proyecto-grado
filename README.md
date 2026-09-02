@@ -1,16 +1,28 @@
-# React + Vite
+# Rein-Vø 
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Descripción del Proyecto
+Este proyecto consiste en el desarrollo de una caneca inteligente capaz de detectar y clasificar residuos de forma automática. Su objetivo principal es promover e incentivar la correcta separación de basura para contribuir al cuidado del medio ambiente y el sentido de pertenecia.
 
-Currently, two official plugins are available:
+## Tecnologías Utilizadas
+- **Cámara ESP 32:** Para la captura de imágenes e identificación visual en tiempo real.
+- **Servomotores (4V):** Para el mecanismo de apertura y separación física de los contenedores.
+- **Protoboard y Electrónica:** Para el ensamble de circuitos y conexiones.
+- **Inteligencia Artificial (YOLO):** Modelo de detección de objetos utilizado para identificar y clasificar cada tipo de residuo.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Autor
+- **Santiago Betancourt Tapia**
+- Correo electrónico: [sbetancourt@mail.colsam.edu.co](mailto:sbetancourt@mail.colsam.edu.co)
 
-## React Compiler
+## Requisitos Previos
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Antes de ejecutar este proyecto, asegúrate de tener instalado:
 
-## Expanding the Oxlint configuration
+* Visual Studio 2022 / Visual Studio Code (con las extensiones recomendadas)
+* [Versión del lenguaje/SDK, ej: .NET SDK 8.0 / Node.js v18+]
+* [Gestor de base de datos si aplica]
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Instalación y Ejecución
+
+1. **Clonar el repositorio:**
+   ```bash
+   git clone [https://github.com/sbetancourt-god/Rein-Vo-.git](https://github.com/sbetancourt-god/Rein-Vo-.git)
