@@ -1,27 +1,36 @@
-# Rein-Vø 
+# Rein-Vo
 
-## Descripción del Proyecto
-Este proyecto consiste en el desarrollo de una caneca inteligente capaz de detectar y clasificar residuos de forma automática. Su objetivo principal es promover e incentivar la correcta separación de basura para contribuir al cuidado del medio ambiente y el sentido de pertenecia.
+Un proyecto desarrollado como trabajo académico por dos estudiantes, enfocado en la detección y clasificación de residuos en la institución educativa  
+
+## Integrantes
+
+* **Diego Andres Ferrer** - Remplazar los cogigos de la pagina
+* **Santiago Batancourt** - Realizo el promt para la pagina
+* **Miguel Villegas** - Programador y elaborador de la estructura de la caneca
 
 ## Tecnologías Utilizadas
-- **Cámara ESP 32:** Para la captura de imágenes e identificación visual en tiempo real.
-- **Servomotores (4V):** Para el mecanismo de apertura y separación física de los contenedores.
-- **Protoboard y Electrónica:** Para el ensamble de circuitos y conexiones.
-- **Inteligencia Artificial (YOLO):** Modelo de detección de objetos utilizado para identificar y clasificar cada tipo de residuo.
 
-## Autor
-- **Santiago Betancourt Tapia**
-- Correo electrónico: [sbetancourt@mail.colsam.edu.co](mailto:sbetancourt@mail.colsam.edu.co)
+- **Entorno de desarrollo:** Visual Studio code
+- **Lenguajes:** C++
+- **Librerías:** React
+- **Base de Datos:** SQL Server
+- **Hadware:** Servo motores(4V, Para el mecanismo de apertura y separación física de los contenedores), camara ESP32 scam(Para la captura de imágenes e identificación visual en tiempo real), Protoboard y Electrónica(Para el ensamble de circuitos y conexiones).
+- **Sofware:** Inteligencia artificial Yolo y Arduino ide.
+
+## Características Principales
+
+* Facilita la recolección de residuos en el área que se ah de colocar la caneca, mejorando el ambiente escolar y enseñando la importancia de mantener un sitio determinado limpio y aseado de manera dinámica. 
+* Mejora de sobremanera la versatilidad en la recolección de residuos en compañía de los colaboradores del aseo, facilitando su trabajo.
 
 ## Requisitos Previos
 
-Antes de ejecutar este proyecto, asegúrate de tener instalado:
+Antes de ejecutar este proyecto, asegúrate de tener:
 
-* Ubicación física adecuada para el sistema de recolección de residuos.
-* Entorno de desarrollo para ESP32 (Arduino IDE o PlatformIO).
+- Una ubicación especifica de la caneca de clasificación y recolección de residuos.
+- **C++** instalado en el equipo principal para la ejecución del modelo de IA.
 
-## Instalación y Ejecución
 
 1. **Clonar el repositorio:**
    ```bash
+
    git clone [https://github.com/sbetancourt-god/Rein-Vo-.git](https://github.com/sbetancourt-god/Rein-Vo-.git)
