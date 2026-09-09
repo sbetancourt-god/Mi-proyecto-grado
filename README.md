@@ -17,9 +17,7 @@ Este proyecto consiste en el desarrollo de una caneca inteligente capaz de detec
 
 Antes de ejecutar este proyecto, asegúrate de tener instalado:
 
-* Visual Studio 2022 / Visual Studio Code (con las extensiones recomendadas)
-* [Versión del lenguaje/SDK, ej: .NET SDK 8.0 / Node.js v18+]
-* [Gestor de base de datos si aplica]
+- Sitio donde estará la caneca, donde ese lugar sea la mejor ubicación para la recolección de residuos. 
 
 ## Instalación y Ejecución
 
