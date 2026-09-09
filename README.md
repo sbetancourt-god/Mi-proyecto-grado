@@ -17,7 +17,8 @@ Este proyecto consiste en el desarrollo de una caneca inteligente capaz de detec
 
 Antes de ejecutar este proyecto, asegúrate de tener instalado:
 
-- Sitio donde estará la caneca, donde ese lugar sea la mejor ubicación para la recolección de residuos. 
+* Ubicación física adecuada para el sistema de recolección de residuos.
+* Entorno de desarrollo para ESP32 (Arduino IDE o PlatformIO).
 
 ## Instalación y Ejecución
 
