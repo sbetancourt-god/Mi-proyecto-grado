@@ -4,7 +4,7 @@ Un proyecto desarrollado como trabajo académico por dos estudiantes, enfocado e
 
 ## Integrantes
 
-* **Diego Andres Ferrer** - Remplazar los cogigos de la pagina
+* **Diego Andres Ferrer** - Remplazar los codigos de la pagina
 * **Santiago Batancourt** - Realizo el promt para la pagina
 * **Miguel Villegas** - Programador y elaborador de la estructura de la caneca
 
